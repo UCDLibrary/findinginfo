@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+  <activities>
+    <activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise" type="http://adlnet.gov/expapi/activities/course">
+      <name lang="en-US">Finding Information</name>
+      <description lang="en-US">Learning how to become an effective information searcher is an essential skill that you will use throughout your time in university and in your professional career.At the end of this &lt;strong&gt;15 minute tutorial&amp;nbsp;&lt;/strong&gt;you will:&lt;ul&gt;&lt;li&gt;Know how to identify relevant keywords and subject headings for your searches.&lt;/li&gt;&lt;li&gt;Know how to structure your information searches effectively across a number of different online platforms.&lt;/li&gt;&lt;li&gt;Be able to use a variety of search interfaces in both academic and open web resources&lt;strong&gt;.&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;Understand the limitations of GenAI tools in information searches.&lt;/li&gt;&lt;/ul&gt;&lt;strong&gt;Click on the Start Tutorial button above to begin.&lt;/strong&gt;</description>
+      <launch lang="en-US">index.html</launch>
+    </activity>
+      <activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/_cLLEOX4wwWs1JJBW2lQMRCtqi_yE6QA" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Lesson Navigation and Accessibility Features/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/vee6ARlDesknB9IpqXiAKj8CR2wWHRb8" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Before you search/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/816-e4X9VFFt7Kb75BaxsmyadgRskiRj" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Search Tips/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/o8a8-UXnJl8EU9NjgszJg8Xm_X90Egb6" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Search Terms/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/RF4OrN7u4AF-6JbOTYyyVwhM4U4vT9yk" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Searching UCD Library OneSearch/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/hdHUpZ3jIHBv24c4_GZygM0PsZXo3qVu" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Searching individual databases/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/28GIHM0qkeRgX_8yHlXZqeDErxz7Pggq" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Searching Google Scholar/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/QgHxDZQUdTU0oNF_x5XnbF8ExQdEbgVG" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Searching the Web/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/arZuhK8Xg_laJO35aZKbpkZQoo32QJ09" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Finding Information Quiz/quiz</name>
+      <description lang="en-US">After completing all sections in this Finding Information tutorial, you are ready to answer our quiz questions. The questions will test your knowledge of ways to find and evaluate information. You may want to take this opportunity to review the material in the tutorial.</description>
+    </activity>
+                                  
+<activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/arZuhK8Xg_laJO35aZKbpkZQoo32QJ09/cl81qgb5n00032a6fr19i6kdf" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Which of the following are strategies for searching databases? Select all that apply</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl81qgb5n00042a6fy5jcule3</correctResponsePattern>
+    <correctResponsePattern>choice_cl81ra5vz002f2a6f3zbo9ka6</correctResponsePattern>
+    <correctResponsePattern>choice_cl81ra8qn002s2a6f2dpxkobb</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl81qgb5n00042a6fy5jcule3</id>
+    <description lang="en-US">Phrase searching</description>
+  </component>
+    <component>
+    <id>choice_cl81qgb5n00052a6fh6ty5vsm</id>
+    <description lang="en-US">Traction</description>
+  </component>
+    <component>
+    <id>choice_cl81ra01g001w2a6fjij215g2</id>
+    <description lang="en-US">Playing cards</description>
+  </component>
+    <component>
+    <id>choice_cl81ra5vz002f2a6f3zbo9ka6</id>
+    <description lang="en-US">Filters</description>
+  </component>
+    <component>
+    <id>choice_cl81ra8qn002s2a6f2dpxkobb</id>
+    <description lang="en-US">Truncation</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/arZuhK8Xg_laJO35aZKbpkZQoo32QJ09/cl81rr4fo015f2a6fl4s93acw" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">AND, OR and NOT are known as &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;  &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;operators</name>
+  <description lang="en-US"></description>
+  <interactionType>long-fill-in</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>{case_matters=false}Boolean </correctResponsePattern>
+    <correctResponsePattern>{case_matters=false}boolean</correctResponsePattern>
+    </correctResponsePatterns>
+  </activity>
+                              
+<activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/arZuhK8Xg_laJO35aZKbpkZQoo32QJ09/cl81rm76p01062a6fek0n2mck" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Which of these sources should you use to find information for an academic assignment or dissertation?</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl81rm76p01072a6fxy4xhdle</correctResponsePattern>
+    <correctResponsePattern>choice_cl81rm76p01082a6fs72jyf5y</correctResponsePattern>
+    <correctResponsePattern>choice_cl81rog0l01092a6ftzcdz5kb</correctResponsePattern>
+    <correctResponsePattern>choice_cl81rpbpa010a2a6fk6vwm9v1</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl81rm76p01072a6fxy4xhdle</id>
+    <description lang="en-US">UCD Library&amp;#39;s OneSearch</description>
+  </component>
+    <component>
+    <id>choice_cl81rm76p01082a6fs72jyf5y</id>
+    <description lang="en-US">Subject-specific databases</description>
+  </component>
+    <component>
+    <id>choice_cl81rog0l01092a6ftzcdz5kb</id>
+    <description lang="en-US">Google Scholar</description>
+  </component>
+    <component>
+    <id>choice_cl81rpbpa010a2a6fk6vwm9v1</id>
+    <description lang="en-US">The open web</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/arZuhK8Xg_laJO35aZKbpkZQoo32QJ09/cl81qgb5n00062a6fsu2shs6d" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Which of the following should be used to evaluate information on the web or on social media?</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl81qgb5n00082a6fspqne3pm</correctResponsePattern>
+    <correctResponsePattern>choice_cl81qgb5n000a2a6fd2banf9e</correctResponsePattern>
+    <correctResponsePattern>choice_cl81rg6ot00ie2a6fl6nc3n23</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl81qgb5n00072a6f0wrigur3</id>
+    <description lang="en-US">Audacity</description>
+  </component>
+    <component>
+    <id>choice_cl81qgb5n00092a6fqninj0ju</id>
+    <description lang="en-US">Context</description>
+  </component>
+    <component>
+    <id>choice_cl81qgb5n000a2a6fd2banf9e</id>
+    <description lang="en-US">Objectivity</description>
+  </component>
+    <component>
+    <id>choice_cl81qgb5n00082a6fspqne3pm</id>
+    <description lang="en-US">Accuracy</description>
+  </component>
+    <component>
+    <id>choice_cl81rg6ot00ie2a6fl6nc3n23</id>
+    <description lang="en-US">Currency</description>
+  </component>
+    </choices>
+  </activity>
+                      <activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/YPoJHAThqjjlVBrYqe-vZmAjcOukHrBn" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">End of Tutorial/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://Wfh5LFD_WVlVPNbZnz_GR4_Mw8VW_-ey_rise/oVYlU4oZKkVL0f4o5sNIFt1Janr02q-T" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Acknowledgements/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+        </activities>
+</tincan>
